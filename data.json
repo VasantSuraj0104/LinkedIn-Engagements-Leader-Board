@@ -1,7 +1,7 @@
 {
-  "week_label": "2026-W47",
-  "week_end": "2026-11-20",
-  "week_start": "2026-11-16",
+  "week_label": "2026-W48",
+  "week_end": "2026-11-27",
+  "week_start": "2026-11-23",
   "history": [
     {
       "week_label": "2026-W31",
@@ -1107,42 +1107,118 @@
           "rank": 8
         }
       ]
+    },
+    {
+      "week_label": "2026-W48",
+      "week_end": "2026-11-27",
+      "tracked": [],
+      "week_start": "2026-11-23",
+      "generated_at": "2026-12-02T11:04:28.688Z",
+      "people": [
+        {
+          "id": "mansi",
+          "name": "Mansi",
+          "icp": 37,
+          "total": 239,
+          "rank": 1
+        },
+        {
+          "id": "sri",
+          "name": "Sri",
+          "icp": 22,
+          "total": 94,
+          "rank": 2
+        },
+        {
+          "id": "praveen",
+          "name": "Praveen",
+          "icp": 14,
+          "total": 54,
+          "rank": 3
+        },
+        {
+          "id": "subiksha",
+          "name": "Subiksha",
+          "icp": 2,
+          "total": 4,
+          "rank": 4
+        },
+        {
+          "id": "aditi",
+          "name": "Aditi",
+          "icp": 0,
+          "total": 0,
+          "rank": 5
+        },
+        {
+          "id": "amith",
+          "name": "Amith",
+          "icp": 0,
+          "total": 0,
+          "rank": 6
+        },
+        {
+          "id": "darshan",
+          "name": "Darshan",
+          "icp": 0,
+          "total": 0,
+          "rank": 7
+        },
+        {
+          "id": "ganesh",
+          "name": "Ganesh",
+          "icp": 0,
+          "total": 0,
+          "rank": 8
+        }
+      ]
     }
   ],
-  "generated_at": "2026-11-25T11:05:57.645Z",
+  "generated_at": "2026-12-02T11:04:28.688Z",
   "people": [
-    {
-      "id": "sri",
-      "name": "Sri",
-      "icp": 14,
-      "total": 74,
-      "comments": 7,
-      "reposts": 2,
-      "uniqueEngagers": 64,
-      "rank": 1,
-      "prevRank": 1
-    },
     {
       "id": "mansi",
       "name": "Mansi",
-      "icp": 7,
-      "total": 50,
-      "comments": 5,
-      "reposts": 0,
-      "uniqueEngagers": 44,
+      "icp": 37,
+      "total": 239,
+      "comments": 23,
+      "reposts": 2,
+      "uniqueEngagers": 200,
+      "rank": 1,
+      "prevRank": 2
+    },
+    {
+      "id": "sri",
+      "name": "Sri",
+      "icp": 22,
+      "total": 94,
+      "comments": 6,
+      "reposts": 3,
+      "uniqueEngagers": 83,
       "rank": 2,
-      "prevRank": 7
+      "prevRank": 1
     },
     {
       "id": "praveen",
       "name": "Praveen",
-      "icp": 4,
-      "total": 32,
-      "comments": 8,
-      "reposts": 0,
-      "uniqueEngagers": 29,
+      "icp": 14,
+      "total": 54,
+      "comments": 4,
+      "reposts": 3,
+      "uniqueEngagers": 49,
       "rank": 3,
-      "prevRank": 2
+      "prevRank": 3
+    },
+    {
+      "id": "subiksha",
+      "name": "Subiksha",
+      "icp": 2,
+      "total": 4,
+      "comments": 1,
+      "reposts": 0,
+      "uniqueEngagers": 4,
+      "rank": 4,
+      "prevRank": 8
     },
     {
       "id": "aditi",
@@ -1152,8 +1228,8 @@
       "comments": 0,
       "reposts": 0,
       "uniqueEngagers": 0,
-      "rank": 4,
-      "prevRank": 3
+      "rank": 5,
+      "prevRank": 4
     },
     {
       "id": "amith",
@@ -1163,8 +1239,8 @@
       "comments": 0,
       "reposts": 0,
       "uniqueEngagers": 0,
-      "rank": 5,
-      "prevRank": 4
+      "rank": 6,
+      "prevRank": 5
     },
     {
       "id": "darshan",
@@ -1174,8 +1250,8 @@
       "comments": 0,
       "reposts": 0,
       "uniqueEngagers": 0,
-      "rank": 6,
-      "prevRank": 5
+      "rank": 7,
+      "prevRank": 6
     },
     {
       "id": "ganesh",
@@ -1185,52 +1261,121 @@
       "comments": 0,
       "reposts": 0,
       "uniqueEngagers": 0,
-      "rank": 7,
-      "prevRank": 6
-    },
-    {
-      "id": "subiksha",
-      "name": "Subiksha",
-      "icp": 0,
-      "total": 0,
-      "comments": 0,
-      "reposts": 0,
-      "uniqueEngagers": 0,
       "rank": 8,
-      "prevRank": 8
+      "prevRank": 7
     }
   ],
   "tracked": [],
   "engagers": [
     {
-      "name": "AdhiShankar C",
-      "title": "Marketing Lead",
-      "co": "Cegeka",
+      "name": "Saba Khan",
+      "title": "Senior Growth Marketing Manager",
+      "co": "TagMango",
       "fn": "Target title",
       "seniority": "Listed",
       "icp": true,
       "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAUo25MBNGoFdYCe2zpe6f3vCXSqv6T-c5o"
+      "url": "https://www.linkedin.com/in/ACoAACaO6rwB14p9ND_Vv8Z4a4NdVxYzwp7Kybw"
     },
     {
-      "name": "Mani Nafde",
-      "title": "Senior Account Director",
+      "name": "Pranjal Bharti",
+      "title": "Head of Marketing",
+      "co": "ContraVault AI",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADhzF-MB6INuXv93QxY1ZTCcdIHpHj6i224"
+    },
+    {
+      "name": "Shreyas Mulgund",
+      "title": "AVP - Demand Generation & Integrated Campaigns",
+      "co": "Netcore",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAANZdc8BgydY-zhnXLNG-qfFVgbmqGFxmsU"
+    },
+    {
+      "name": "Sumanglam Bhatt",
+      "title": "Product Marketing Manager",
+      "co": "Cyware",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACCmKBUBXBrV7EDJNTZKh2sY5gclt202Ypc"
+    },
+    {
+      "name": "Roua Aouni",
+      "title": "EA to Chief of Staff",
+      "co": "VentureCopilot",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACMa3S4B_-Wp3lDcafsrN0Rn7BFP2wjuDQY"
+    },
+    {
+      "name": "Rapti S Gupta",
+      "title": "Fractional CMO",
+      "co": "Self Employed",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAyJs5QBfhB-1ZDM4k6a1Ukym4HrDsEjMRY"
+    },
+    {
+      "name": "Premal Kotecha",
+      "title": "Head of Performance & Expansion",
       "co": "LinkedIn",
       "fn": "Marketing",
-      "seniority": "Director",
+      "seniority": "Head",
       "icp": true,
       "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAkir6MBgJ8INsDqBPyozCx24FIvoGXc5EQ"
+      "url": "https://www.linkedin.com/in/ACoAAApgBSABRfVSlGR9rkgDZqQtg8Ce19HYcxA"
     },
     {
-      "name": "Mariana Klober",
-      "title": "Community Lead (Global)",
-      "co": "Genspark",
+      "name": "Aishwarya Pillai",
+      "title": "SEO Content Specialist",
+      "co": "G2",
       "fn": "Target title",
       "seniority": "Listed",
       "icp": true,
       "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAABMWvcMBdharD1UsC3prxXpM5PGBJ9g7Wv8"
+      "url": "https://www.linkedin.com/in/ACoAACYATKMBr4wVN44Qk0c3Fmj9EHNB_2UHL7U"
+    },
+    {
+      "name": "Prince Lwandile Cekeshe 🇿🇦",
+      "title": "Communications Lead - East & Southern Africa",
+      "co": "Bureau Veritas",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACtgZ5YB6stbPMXdhd6FaFx7rqYZMOOcoog"
+    },
+    {
+      "name": "Suhani Goel",
+      "title": "Strategist",
+      "co": "SOCIALCX",
+      "fn": "Brand",
+      "seniority": "Head",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADnH0PwBMRl27OECoYuVZrARLmwkHggT8gM"
+    },
+    {
+      "name": "Rageshree Iyengar",
+      "title": "Marketing Analyst",
+      "co": "PipeRocket Digital",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABpxFFwBAVR7FRC45SGjhyV53GjmUddVMmM"
     },
     {
       "name": "Tanuj Mittal",
@@ -1243,14 +1388,14 @@
       "url": "https://www.linkedin.com/in/ACoAAAqRJAsBnU-F8BNE597GQjYFAsRxvDdDC5Y"
     },
     {
-      "name": "Soumyajit Dey",
-      "title": "Global Head, Digital Campaign Delivery.",
-      "co": "Thoughtworks",
-      "fn": "Target title",
-      "seniority": "Listed",
+      "name": "Prasanna R",
+      "title": "Sales Development Representative",
+      "co": "ZingHR",
+      "fn": "Growth",
+      "seniority": "Head",
       "icp": true,
       "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAKhu8oBtxYnseWgcvfKCDlxX9BL6bkXj70"
+      "url": "https://www.linkedin.com/in/ACoAACkw-XEBJh8nYm8ZaXU0VNXs_j_Z5GsHKKE"
     },
     {
       "name": "Saravanan J",
@@ -1263,114 +1408,324 @@
       "url": "https://www.linkedin.com/in/ACoAABYUFtwBblcpaIeTwgftLvIfj8Ixq58sZ_k"
     },
     {
-      "name": "Rikard Jonsson®️",
-      "title": "CEO",
-      "co": "Hey Sid",
+      "name": "Vipul Mahrishi",
+      "title": "Search Engine Optimization Analyst",
+      "co": "UNIQODE",
       "fn": "Target title",
       "seniority": "Listed",
       "icp": true,
       "on": "Mansi",
-      "url": "https://www.linkedin.com/in/rikard-jonsson"
+      "url": "https://www.linkedin.com/in/ACoAABuZh_sBmeCcybcCIm8HCuyGja4ccG20ha4"
     },
     {
-      "name": "Brandon Nolte",
-      "title": "Head of Growth",
-      "co": "Lemongrove",
-      "fn": "Target title",
-      "seniority": "Listed",
-      "icp": true,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAHZAnoBWSRnPCOWFHBlFJoOxD08Cjda01Y"
-    },
-    {
-      "name": "Addi Avinash Reddy",
-      "title": "Growth Marketing Leader | Enterprise ABM, Demand Generation & Digital GTM",
-      "co": "Digitate",
-      "fn": "Target title",
-      "seniority": "Listed",
-      "icp": true,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAXyMEMB2AQeWpxpti5BpUqgq0cIPvK1Znk"
-    },
-    {
-      "name": "Prashant Chaudhary",
-      "title": "Senior Director of Marketing",
-      "co": "Privado AI",
-      "fn": "Target title",
-      "seniority": "Listed",
-      "icp": true,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAABGF46cBreI8g_28rOYJpSjeKDxiBDAcSSs"
-    },
-    {
-      "name": "Jenny Gardynski",
-      "title": "Sr. Director of Content & Communications",
-      "co": "G2",
-      "fn": "Target title",
-      "seniority": "Listed",
-      "icp": true,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAMv0oIBLi6GKpqVrY1WtzkDQ8s8fi080Q8"
-    },
-    {
-      "name": "Palmer Houchins",
-      "title": "Vice President, Marketing",
-      "co": "G2",
-      "fn": "Marketing",
-      "seniority": "VP",
-      "icp": true,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAADYTXABWmGNFdAXul7wtIjhApdT6V1JQwg"
-    },
-    {
-      "name": "Chetan B.",
-      "title": "Partner",
-      "co": "Wisdom Tree LLP",
+      "name": "Chetan Vij",
+      "title": "Senior Account Director - Growth and Mid-Market",
+      "co": "LinkedIn",
       "fn": "Growth",
+      "seniority": "Director",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAdmp70B35PfE0zIbYapAMVhhoJm0AdIqXo"
+    },
+    {
+      "name": "Neelabja Adkuloo",
+      "title": "Senior Marketing Manager",
+      "co": "Zenskar",
+      "fn": "Demand Generation",
+      "seniority": "Head",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACLqRRkB9G2jvgcldEUF5lwML6kvXjkqFvs"
+    },
+    {
+      "name": "Surya Bhaskar Golagani",
+      "title": "Head of Marketing | Growth & Demand Generation",
+      "co": "Winfo Solutions",
+      "fn": "Demand Generation",
+      "seniority": "Head",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/suryabhaskar"
+    },
+    {
+      "name": "Shalini Murthy",
+      "title": "Content Strategy Manager",
+      "co": "Upkeep Media Inc.",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/shalumurthy"
+    },
+    {
+      "name": "Samiksha Singh",
+      "title": "Global Events Manager",
+      "co": "Hiver",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAB2QNmUBIJr0KADZRzQcgJ4MxoPK4NHOFJA"
+    },
+    {
+      "name": "Mariana Klober",
+      "title": "Community Lead (Global)",
+      "co": "Genspark",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABMWvcMBdharD1UsC3prxXpM5PGBJ9g7Wv8"
+    },
+    {
+      "name": "Soumyajit Dey",
+      "title": "Global Head, Digital Campaign Delivery.",
+      "co": "Thoughtworks",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAKhu8oBtxYnseWgcvfKCDlxX9BL6bkXj70"
+    },
+    {
+      "name": "Shruti Verma",
+      "title": "Fractional Product Marketing Leader",
+      "co": "Brief to Market",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACVUhhIByOKmRqX9vlJHRTr3P91Qc6f1ihg"
+    },
+    {
+      "name": "Rohan Nag",
+      "title": "Digital Marketing Manager -North America, LATAM Geo and Large Deals",
+      "co": "Tata Consultancy Services",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABeN028BoutuW0vOnxEeGaTYqDO2ChoIhjo"
+    },
+    {
+      "name": "Mohit Chauhan",
+      "title": "Social Media Marketing Specialist & Graphic desginer",
+      "co": "Digital Futur",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACqSVXYBieAkG2XSHQaZmGMGcQAlW-NhaVk"
+    },
+    {
+      "name": "Akshaya Chandramouli",
+      "title": "Head of Brand",
+      "co": "Storylane",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACuDi0sBo_Wi3jYH7j_CxiYp9Rirt1C1M2A"
+    },
+    {
+      "name": "Janhavi Nagarhalli",
+      "title": "Product Marketing Manager",
+      "co": "Fuze Finance",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADToECgBrimK9ILbqNj474A6pNm5MY2I_t8"
+    },
+    {
+      "name": "AdhiShankar C",
+      "title": "Marketing Lead",
+      "co": "Cegeka",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAUo25MBNGoFdYCe2zpe6f3vCXSqv6T-c5o"
+    },
+    {
+      "name": "Beryl Fernando",
+      "title": "Assistant Marketing Manager",
+      "co": "Motherhood",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACAKUmgBNHO_b9xMkgnF0YgQFmrYzVyDd4E"
+    },
+    {
+      "name": "Rajiv Nagarajan",
+      "title": "Business Head",
+      "co": "VOIZ | voizworks.com",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/rajivnagarajan"
+    },
+    {
+      "name": "Arun Deepak",
+      "title": "Demand Gen Manager",
+      "co": "7 Eagles",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Subiksha",
+      "url": "https://www.linkedin.com/in/ACoAADpl390B4QsoI40FlEdvywvT75l5F2p3nZM"
+    },
+    {
+      "name": "Shanky T",
+      "title": "Marteting Manager",
+      "co": "7 Eagles",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Subiksha",
+      "url": "https://www.linkedin.com/in/ACoAADKLRQwB2zynHtuL6PzGPGTR4intOk6OYkg"
+    },
+    {
+      "name": "Kasturirangan TM",
+      "title": "Senior Marketing Manager",
+      "co": "OneBill",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/ACoAADoZSpYBpH9A6wv19KfQ7nXJiGr4qJKAPXc"
+    },
+    {
+      "name": "Karthik Shankar",
+      "title": "AVP Marketing",
+      "co": "Temenos",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/ACoAAAD_An0Bhx27cvUQ95hfEpzk69ASv_OICGA"
+    },
+    {
+      "name": "Ravikumar Rajagopal",
+      "title": "Head of Digital Marketing",
+      "co": "Virtusa",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/ACoAAAEM6W0Btjo22YHgMREkmN9cnotyjbaFcIw"
+    },
+    {
+      "name": "Ritesh Singh",
+      "title": "Marketing Operations Manager",
+      "co": "Samaaro",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/ACoAABKDoUUB43P3mxq4ioUdKBLSgmojjjixDS8"
+    },
+    {
+      "name": "Bhagyshri Sipani",
+      "title": "Head of Marketing",
+      "co": "Industrility",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/ACoAACNL7icBeBXD5q7Az5aU8_SWyZKX2_QZKXU"
+    },
+    {
+      "name": "Janeesh Logaprabhu",
+      "title": "Head of Demand Generation",
+      "co": "Onflo",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/ACoAAA8RMQMB-eDHMoA2t4DLa9czbjng_EXWhUU"
+    },
+    {
+      "name": "Ayush Sharma",
+      "title": "Sr Performance Marketing Manager",
+      "co": "TestMu AI",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/ACoAACYFdrQBa0OwqE2OovuRg5p7lwBd1DloN8c"
+    },
+    {
+      "name": "Yasasree Nerayanuri",
+      "title": "Vice President - Marketing & SDR Strategy, Analytics, Ops and AI",
+      "co": "Sprinklr",
+      "fn": "Marketing",
       "seniority": "Head",
       "icp": true,
       "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAAzl2IBM1a5ePzx0YS35qebZ4jH50ZDoDc"
+      "url": "https://www.linkedin.com/in/ACoAAAnSpS4B4z5PnPnPcm5tZNcnl8avTthn2f0"
     },
     {
-      "name": "Reetam D.",
-      "title": "Founder",
-      "co": "GTMist",
+      "name": "Alisha Memon",
+      "title": "Social Media Marketing Manager",
+      "co": "Modulate",
       "fn": "Target title",
       "seniority": "Listed",
       "icp": true,
       "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAYgWCEBzqQVuTgodeWkC-yLXti04-6KY9k"
+      "url": "https://www.linkedin.com/in/ACoAACkPYjEBFpetcm4lFllBKpt2USWTKId2uw0"
     },
     {
-      "name": "Shashwat Ghosh",
-      "title": "Co-Founder and Fractional CMO",
-      "co": "Helix GTM Consulting",
-      "fn": "CMO",
-      "seniority": "CMO",
+      "name": "Anuj Trivedi",
+      "title": "Senior Marketing Manager",
+      "co": "Bankai Infotech",
+      "fn": "Target title",
+      "seniority": "Listed",
       "icp": true,
       "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAACDCVoBGewE5sAoTDjfR2BV1T2PiuYt52Q"
+      "url": "https://www.linkedin.com/in/ACoAABcdqWcB75CAYNNbWnyCvAt8PDpc8Rj9tcU"
     },
     {
-      "name": "Ritu Samdani",
-      "title": "Lead Account Director- Portfolio Business, LinkedIn Marketing Solutions",
-      "co": "LinkedIn",
-      "fn": "Marketing",
-      "seniority": "Director",
+      "name": "Rajesh Ravichandran",
+      "title": "Growth Marketing Manager",
+      "co": "Pana",
+      "fn": "Target title",
+      "seniority": "Listed",
       "icp": true,
       "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAjtl9wBGuXww3h915k7cgXZNwPGkdGQZ8M"
+      "url": "https://www.linkedin.com/in/ACoAAAnUESQB4aJhQjmpVU768PPYuqzI8EYLROs"
     },
     {
-      "name": "Shreyoshi Choudhury",
-      "title": "Sr Account Director - Marketing Solutions",
-      "co": "LinkedIn",
-      "fn": "Marketing",
-      "seniority": "Director",
+      "name": "Surendran Balachandran",
+      "title": "VP of AI-Led Growth",
+      "co": "Atlan",
+      "fn": "Growth",
+      "seniority": "VP",
       "icp": true,
       "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAA2bj00Bq7ayVQmKEoXr5w_9qfXVOzmB_30"
+      "url": "https://www.linkedin.com/in/ACoAAAJ8i70BjEU8knjE3r9M5c3ym3ndM09gsIo"
+    },
+    {
+      "name": "Vignesh P.",
+      "title": "Global Marketing Lead - Partnerships & Alliances",
+      "co": "Tiger Analytics",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/ACoAAA5Qnk4B0dewwXA_exQNQirhU2OjIWEY038"
+    },
+    {
+      "name": "Rashi Arora",
+      "title": "Co-Founder | GTM & Positioning",
+      "co": "Kanpy",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/ACoAACRBUCgBfWP-wEAMOVo_cy7Do0y06OMWF_0"
     },
     {
       "name": "Shaun Lee Wei Rong",
@@ -1383,74 +1738,164 @@
       "url": "https://www.linkedin.com/in/ACoAABEFJkEBWcuiVnGuPAuIsF4Nd6RmEFrlJeA"
     },
     {
-      "name": "Sonia Agrawal",
-      "title": "Manager- Global Marketing",
-      "co": "Hexaware Technologies",
+      "name": "Pranay Anumula",
+      "title": "Director of Growth",
+      "co": "Ceipal",
       "fn": "Target title",
       "seniority": "Listed",
       "icp": true,
       "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAABBuXFkBtZhmx13HCcO-gsdoq3oAB6liC4w"
+      "url": "https://www.linkedin.com/in/ACoAABmdNLEBm16CVEFhiz69q3iK80eqBgfkDe0"
     },
     {
-      "name": "Aswini Bommakanti",
-      "title": "Director - Marketing",
-      "co": "Affle",
+      "name": "👨🏻‍💻 Dipak Vadera",
+      "title": "Fractional Partnerships, Community & Ecosystem Lead",
+      "co": "Dipak Vadera",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/ACoAAATnzqMBgwYUEJdGLuRzs9K5yvaFHrrT-TQ"
+    },
+    {
+      "name": "Chetan B.",
+      "title": "Partner",
+      "co": "Wisdom Tree LLP",
+      "fn": "Growth",
+      "seniority": "Head",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/ACoAAAAzl2IBM1a5ePzx0YS35qebZ4jH50ZDoDc"
+    },
+    {
+      "name": "Sriram Purushothaman",
+      "title": "Head of Sales & GTM",
+      "co": "Vajra Global Consulting Services LLP",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Sri",
+      "url": "https://www.linkedin.com/in/sriramrp"
+    },
+    {
+      "name": "Sathananthan S",
+      "title": "Senior Performance Marketing Specialist",
+      "co": "Ciklum",
       "fn": "Target title",
       "seniority": "Listed",
       "icp": true,
       "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAAAGgutYBOi6C0taya5i3_t-O7rM5uBopUTo"
+      "url": "https://www.linkedin.com/in/ACoAABCqXtwB_rkM5-a6iSnYWZ4z0ZYGucqaoZk"
     },
     {
-      "name": "Shikhar Pant",
-      "title": "Head of Global Marketing",
-      "co": "Disprz",
+      "name": "PARAG MANIKPURE",
+      "title": "Head of Marketing",
+      "co": "63SATS Cybertech",
       "fn": "Target title",
       "seniority": "Listed",
       "icp": true,
       "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAABuhIW8BGvl4ENOVkjKfDveUbUqRt-DSqsA"
+      "url": "https://www.linkedin.com/in/ACoAAA54vWABjCAzOUIf1uOc5i5U21ar3EieHfs"
     },
     {
-      "name": "Swetha S.",
-      "title": "GTM Certified Partner",
-      "co": "GTM Partners",
+      "name": "Sahil Verma",
+      "title": "Associate Manager - Marketing",
+      "co": "iQuanti",
+      "fn": "Demand Generation",
+      "seniority": "Manager",
+      "icp": true,
+      "on": "Praveen",
+      "url": "https://www.linkedin.com/in/ACoAABNuGNsB9Hp8BGZ-3_RMo0MpqvV2bacMGWg"
+    },
+    {
+      "name": "Raju Bakkiyanathan",
+      "title": "Digital Marketing Manager",
+      "co": "Stepsstone Promoters Pvt Ltd",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Praveen",
+      "url": "https://www.linkedin.com/in/ACoAAB9XJVMBuZ-9dwm41wPmc1iFJdl0wPceDAM"
+    },
+    {
+      "name": "Aftab Alam",
+      "title": "Strategic Partnerships",
+      "co": "Ziff Davis",
+      "fn": "Revenue",
+      "seniority": "Head",
+      "icp": true,
+      "on": "Praveen",
+      "url": "https://www.linkedin.com/in/ACoAAAoZFnsBwhACwffw0fFJwiWgBNN6hc0DY0U"
+    },
+    {
+      "name": "Savitha Sampath",
+      "title": "Senior Manager - Brand Marketing",
+      "co": "Great Learning",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Praveen",
+      "url": "https://www.linkedin.com/in/ACoAAB0OwksBBRp2k3Fypwb9cUQTRqVKqfW_aew"
+    },
+    {
+      "name": "Helen Lee",
+      "title": "Head of Agencies, APAC (Ad Tech)",
+      "co": "The Trade Desk",
       "fn": "Growth",
       "seniority": "Head",
       "icp": true,
       "on": "Praveen",
-      "url": "https://www.linkedin.com/in/swethasirupa"
+      "url": "https://www.linkedin.com/in/ACoAAAHIQOMB3UBAxj8wA5vBsRBXbOsFfIQymLw"
     },
     {
-      "name": "Shubham Grover",
-      "title": "B2B Growth Consultant",
-      "co": "Self Employed",
-      "fn": "ABM",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAABd2fmgBPFNf1hiLz9E0kTbbVGUtJ9ebjQo"
+      "name": "Kushal Walia",
+      "title": "Brand & Strategy",
+      "co": "Sciometrix",
+      "fn": "Marketing",
+      "seniority": "Head",
+      "icp": true,
+      "on": "Praveen",
+      "url": "https://www.linkedin.com/in/ACoAAAdzwRsBQ6K50AFNOhtWb-u1b2sHBqP9q64"
     },
     {
-      "name": "Jatin K.",
-      "title": "Business Development & GTM Specialist",
-      "co": "FluxForce AI",
-      "fn": "Revenue",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAADu7ipEBQ6fneB0kw5Hc5VnHoGQr_1bJUx8"
+      "name": "Vanessa Zillig",
+      "title": "Senior Partner Manager - BD Product Partnership",
+      "co": "LinkedIn",
+      "fn": "Growth",
+      "seniority": "Head",
+      "icp": true,
+      "on": "Praveen",
+      "url": "https://www.linkedin.com/in/ACoAAAFe3MIBgYJS91t3JAYrLJVmL7kepdUqhoA"
     },
     {
-      "name": "Abhishek M.",
-      "title": "GTM Strategist",
-      "co": "Unboring GTM",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAEdMCgEBWn_h5XMhQkogd48h1giFu9EVaS0"
+      "name": "Samarth madan",
+      "title": "Account Manager",
+      "co": "InMobi Advertising",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Praveen",
+      "url": "https://www.linkedin.com/in/ACoAABrYzb8BH3GQCOaD83NewuoLMIA_XdxVyFk"
+    },
+    {
+      "name": "Serhii Halchuk",
+      "title": "Owner & Founder | Digital Marketing for Home Services & Contractors",
+      "co": "Leads4build",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Praveen",
+      "url": "https://www.linkedin.com/in/ACoAAAf1kHsBjk8nfwA6rV200b6SA-mQv62FH10"
+    },
+    {
+      "name": "Sandeep Gulati🎯",
+      "title": "AI & Automation Marketing Director",
+      "co": "Caremark Camden",
+      "fn": "Target title",
+      "seniority": "Listed",
+      "icp": true,
+      "on": "Praveen",
+      "url": "https://www.linkedin.com/in/ACoAAASP8uQBMZ0ePzsMnUKJGVNmoaWiHY1N-hU"
     },
     {
       "name": "Chithra Krishnadasan",
@@ -1463,34 +1908,514 @@
       "url": "https://www.linkedin.com/in/ACoAAChrj5IBM8iBhoP4vZ4U9EO55VD_kEL1yuo"
     },
     {
-      "name": "Olga Denisova",
-      "title": "CMO",
-      "co": "GotPhoto.com | fotograf.de",
+      "name": "Nihal Ahamed M",
+      "title": "GTM Consultant",
+      "co": "Freelance",
+      "fn": "ABM",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACfUhxABbfMzekGBX12a0AtmlIRmZ5rDYGM"
+    },
+    {
+      "name": "Abhishek M.",
+      "title": "GTM Strategist",
+      "co": "Unboring GTM",
       "fn": "",
       "seniority": "",
       "icp": false,
       "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAUeBHkBqBWeRiG__MKbeWPrGk6A9fukwkA"
+      "url": "https://www.linkedin.com/in/ACoAAEdMCgEBWn_h5XMhQkogd48h1giFu9EVaS0"
     },
     {
-      "name": "Arindam Das",
-      "title": "Paid Marketing Specialist",
-      "co": "TripleDart",
-      "fn": "Demand Generation",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAACCSGXEBCtR8lCYfll6RbdKzWBLp9ydjs88"
-    },
-    {
-      "name": "Niranjan Karnam",
-      "title": "Product Engineer",
-      "co": "Vieu",
+      "name": "Paras Shah",
+      "title": "Assistant Manager - Digital Initiatives",
+      "co": "Zuventus Healthcare Limited, Mumbai",
       "fn": "",
       "seniority": "",
       "icp": false,
       "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAB2JgDEBz8khypTV4kJqbYbRWK-I2wCZSgM"
+      "url": "https://www.linkedin.com/in/ACoAABZ8cCoB2tI_tEf7JASy2pHASOmFTzVpIcc"
+    },
+    {
+      "name": "Parth Ajmera",
+      "title": "Marketing (Growth)",
+      "co": "Hunger Inc.",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADz8j7YBwauNYIEetIPlLgkFIzS7PYOe0a8"
+    },
+    {
+      "name": "Govind Peswani",
+      "title": "Co-Founder",
+      "co": "Arthealos Ventures",
+      "fn": "",
+      "seniority": "Director",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAeypsUBpswqpt1CXM9unacFH6Ty9HgGR8Q"
+    },
+    {
+      "name": "Pranay Kethireddy",
+      "title": "Software Engineer",
+      "co": "Apple",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACRyNj4B87IL3H4cdBwbJo9Em2vgTreoBk0"
+    },
+    {
+      "name": "Raj Gandhi",
+      "title": "Head - Performance Marketing",
+      "co": "TruNativ",
+      "fn": "Marketing",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABXESHcB3AlpQw3XllV6_GyhS0kwus0dF00"
+    },
+    {
+      "name": "Madhurima Chatterjee",
+      "title": "Senior Digital Content Producer",
+      "co": "Times Internet",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADEKNFMBmN3mahNBF6O6U3fIGp_fGYWPGl8"
+    },
+    {
+      "name": "Nabamita Bhattacharjee",
+      "title": "Chemistry Faculty",
+      "co": "ALLEN Digital",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABCf-XABJl9hKtgdfojBlJMX0eGOZMG0qys"
+    },
+    {
+      "name": "CA Navgun Singh",
+      "title": "Senior Associate",
+      "co": "KPMG",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACz_gqQB67pscBYspA5jEFusUQr3eaPlbBg"
+    },
+    {
+      "name": "Sahil Yashwantrao",
+      "title": "Associate - Data Management & Quantitative Analysis",
+      "co": "BNY",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADGrYn8BixIFKr89r_2K90kKkZH7U5Ifh54"
+    },
+    {
+      "name": "Farazdak Hafizjee",
+      "title": "Founder",
+      "co": "MumbAI Catalyst",
+      "fn": "Growth",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAACSnJYBQU_7RSWkmkzCAl7CnITveii3Krc"
+    },
+    {
+      "name": "Vishnu Muraleedharan",
+      "title": "Senior Associate",
+      "co": "Deloitte",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAEQ2638BglXpnxbK0y_xVGt5PNPZ1qXT90o"
+    },
+    {
+      "name": "Sandhya Simhan",
+      "title": "Head of B2B Content Marketing",
+      "co": "OpenAI",
+      "fn": "Marketing",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAP34MQBoLO4KIhd0eQVL8e7sScqcvYbNPY"
+    },
+    {
+      "name": "Navanit Dubey",
+      "title": "AI ENGINEER 2B",
+      "co": "Ciena",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAB2V62MBekm_7u8kKzl-7eVR6ElpeRutJ68"
+    },
+    {
+      "name": "Parth Suba",
+      "title": "AI Search & SEO Strategy Advisor",
+      "co": "SEO is Marathon",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAA9DLP4BkifTgbCS40o9O1Jhn6hXjOH1vpQ"
+    },
+    {
+      "name": "Nishant Ahuja",
+      "title": "Senior Vice President",
+      "co": "INDmoney",
+      "fn": "",
+      "seniority": "SVP",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAApAyXsBGhsyQkKYb1GUAHW8Yx5iky8CRtc"
+    },
+    {
+      "name": "Amrith Menon",
+      "title": "Associate Director",
+      "co": "KPMG India",
+      "fn": "",
+      "seniority": "Director",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABfdrDgBECCrnQqvJxlaaG6oe3dTieMQSlM"
+    },
+    {
+      "name": "Mitali Jain",
+      "title": "Founder",
+      "co": "Scalent Solutions",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAtgotIBgzWAMG0ci43bwISQ_sR5rjksD2U"
+    },
+    {
+      "name": "Kritika Jain",
+      "title": "Growth and Operations Lead",
+      "co": "Adbrew",
+      "fn": "Growth",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADE670kBR2TAHxFDX7qi-o_nCHgPrFNXURo"
+    },
+    {
+      "name": "Nitesh Ahuja",
+      "title": "Co-Founder",
+      "co": "Brainberry",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACdBIzABYzxUQEMf_OuZjTGJG1C5iJnYL1o"
+    },
+    {
+      "name": "Saptashi Bhowmik",
+      "title": "Manager - Marketing",
+      "co": "Klaar",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACLpiE0BlcctNSeM-JJnW-qAx-GiPxOcCn4"
+    },
+    {
+      "name": "Aparna Seshadri",
+      "title": "Full-time parenting",
+      "co": "Career Break",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADaIszsBEbwXSDtPPSlKKM-r_VlxP_xD9Do"
+    },
+    {
+      "name": "Tanishq Munjal",
+      "title": "Business Development Representative & Account Executive",
+      "co": "Spear Growth",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAD1nmZABloNOKZPzDJ8c-jR_TpWs3lsr1bw"
+    },
+    {
+      "name": "Dharti Popat",
+      "title": "Senior Content Writer",
+      "co": "Freelance",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAaYa8QB8TZPKm_tCW4bTan7OYO4dXhN16U"
+    },
+    {
+      "name": "Prateek Singh",
+      "title": "Chief Yapping Officer | Product & Growth Lead",
+      "co": "VoiceMOAT",
+      "fn": "Brand",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABKYHU4BR0J_BIUUVJ9lDUFaEG4Z5ySN8qI"
+    },
+    {
+      "name": "Abdul Saigar",
+      "title": "Copywriter",
+      "co": "Angootha Chaap Studios",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACzOuWQBeZxQr_Q1SKD3lQje0Nqp-gn00R0"
+    },
+    {
+      "name": "Anshu Shandilya",
+      "title": "Senior Copywriter",
+      "co": "ContentBeta",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACAaKjoBkgFDedrOask2MSOiRb3_dQwjgzU"
+    },
+    {
+      "name": "Amit Gulati",
+      "title": "Chief Growth Officer",
+      "co": "Indpro AB",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAG0_30BP3hRlTMjReLiXXzGMgqES2Ircoo"
+    },
+    {
+      "name": "Jeba Ellis",
+      "title": "Senior Executive Talent Acquisition",
+      "co": "Dr.Agarwal's Eye Hospital",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAB3dCQ4B1NeRjUXMgOi0amLQqM1sKC_5fp0"
+    },
+    {
+      "name": "Mohammad Ziyad",
+      "title": "Account Executive",
+      "co": "Adbrew",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADe35mABIg8AvEP3YxECWD279HPc5X3J0NU"
+    },
+    {
+      "name": "Akhil Jose",
+      "title": "Manager : ET&P - Finance Transformation",
+      "co": "Deloitte",
+      "fn": "",
+      "seniority": "Manager",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAB4NsqUBlcCiysDaJiX-AGw3GrxMakQVI-8"
+    },
+    {
+      "name": "Hemal Shah",
+      "title": "Associate Director - Presales & Consulting",
+      "co": "Exafluence",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAKUkF0BQMVYLBQb4RsgfV52-LwSTw0KZIQ"
+    },
+    {
+      "name": "Zaid Siddique",
+      "title": "GTM Automation Engineer",
+      "co": "TalentlyX",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACQWuq8Bp5Fe0nxQnhjFpO4k96XCAGjiKLo"
+    },
+    {
+      "name": "Pakshal Bhandari",
+      "title": "Account Executive – Sales Navigator, Agentic AI | New Business Acquisition",
+      "co": "LinkedIn",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAD0I__EBMMdQ7Fi0CU1MqJRBzFYRWf6smnU"
+    },
+    {
+      "name": "Anant Ganesh",
+      "title": "Independent Consultant – Business Growth",
+      "co": "Self-employed",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAEL39wBvQmy2rNAnu4TzhwjRWEd1PKwhik"
+    },
+    {
+      "name": "Pragya Saraf",
+      "title": "Strategic Marketing",
+      "co": "Icomera",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACHk200BeFkHhmmH0wwoVqkUJ8rAB7wTI-g"
+    },
+    {
+      "name": "Akumoni Pegu",
+      "title": "Intern",
+      "co": "Zolo",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADj0VW8BZetU2CIHL16hQknZSIYY6UUguJ0"
+    },
+    {
+      "name": "Arun Athi",
+      "title": "Co-Founder & CEO",
+      "co": "NuAltus AI",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABbZg8cBtFu_pJrOwfK-9k8qG1U_Ru2o8lM"
+    },
+    {
+      "name": "Anjali Mishra",
+      "title": "Founder's Office - Business Manager",
+      "co": "Kuku",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABfRNsYBn8rggE8OsPjg4YsT7tkMu9Ok2-c"
+    },
+    {
+      "name": "Alok Singh",
+      "title": "Internship Trainee",
+      "co": "Emertxe Information Technologies",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAD9pFCoBMRw1D5tzAkY6dOWuTZiYtXCV5KU"
+    },
+    {
+      "name": "Akarsh K.",
+      "title": "SEO Director",
+      "co": "Botpresso",
+      "fn": "",
+      "seniority": "Director",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACZEW2ABIM59V7azFJGpJQo_qUzvBfOC4Gc"
+    },
+    {
+      "name": "Kiran Kumar B",
+      "title": "LinkedIn Positioning & Ghostwriting for CA Firm Founding Partners",
+      "co": "Firm & Visible",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADD582MBbu0tf9pdkt2DfJbLWxxFrVwE16Y"
+    },
+    {
+      "name": "Gaurav Chetnani",
+      "title": "Founder Office",
+      "co": "Tracktion",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAENAYIgBSzBE-xxgRZV95J7kdAAUGNFQvxw"
+    },
+    {
+      "name": "Salai Sangheetha Parthasarathy",
+      "title": "CEO, Sangparth.com",
+      "co": "Sangparth Inc.",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAApluEBwBjWLrsIpCjLGt7tES_oSRhDkQI"
+    },
+    {
+      "name": "Vibhuti Sahu",
+      "title": "Consultant, Client Services",
+      "co": "Phreesia",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACrY7zUBR4LIjGjvHVuPq2i1c15Nto76R8I"
+    },
+    {
+      "name": "Prasad Hatti",
+      "title": "Founder, Finance Automation & Growth Consulting",
+      "co": "-",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAGEjPOgBh9fr3hiTzyBYg0g0KJOXOcUXf9w"
+    },
+    {
+      "name": "Allen R Kerketta",
+      "title": "AVP",
+      "co": "EY-Parthenon",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAciDkgBYGWMPncIR_ij16PK1DIvy6HPJOc"
+    },
+    {
+      "name": "Pranav V.",
+      "title": "Associate Manager",
+      "co": "EY",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAqacqgB83MQBApcpdRmI7o35rHXHIx5RyE"
+    },
+    {
+      "name": "CA Venkatesh Masineni",
+      "title": "Associate Manager",
+      "co": "EY",
+      "fn": "",
+      "seniority": "Manager",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADvYsysBuU0OuWnZbO8PSLrZFQAySirZM9A"
+    },
+    {
+      "name": "Pruthvi Mehta",
+      "title": "Content Creator",
+      "co": "Instagram",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAC-qi04Buwu9GMxmPUTg6GhkL0XD02IKqg8"
     },
     {
       "name": "Nidhi Kulkarni",
@@ -1503,544 +2428,74 @@
       "url": "https://www.linkedin.com/in/ACoAAAmMYZsBE8EgtOeku2Yrh3bwT-in2IkYdSQ"
     },
     {
-      "name": "Sharadha Srinivasan",
-      "title": "Client Solutions Manager, Linkedin Marketing Solutions",
-      "co": "LinkedIn",
+      "name": "Abhyudaya Avasthi",
+      "title": "India Office",
+      "co": "BioStack Platforms",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACWv34cBMAh6seDleI_EeiCkVJwRKyNtfvE"
+    },
+    {
+      "name": "Vidisha Raina",
+      "title": "Head of Recruitment",
+      "co": "Two Brothers India Farms®",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABGyHXQBRyBl27VC9VNSI7NGHysel9F3B3w"
+    },
+    {
+      "name": "Pranav Dutta",
+      "title": "Mobilisation Specialist",
+      "co": "Accenture",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACJjf1YBqYXcR3wuN7Q1gqetS5DXiYlZczc"
+    },
+    {
+      "name": "Rahul Muddhapuram",
+      "title": "Data Scientist",
+      "co": "Integrated.Travel",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADGdpbgB-WR2CcYKcAblucAwgnBFeYRh4Yc"
+    },
+    {
+      "name": "Khadija Zaman",
+      "title": "AI Search Manager",
+      "co": "Disrupt.com",
       "fn": "",
       "seniority": "Manager",
       "icp": false,
       "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAABLPPvcBzY8LKV3y3Gk9oYZSVKv6lFh4BG8"
+      "url": "https://www.linkedin.com/in/ACoAADFtiioBSfftPeKC3wis7oosbIkP0xa79BU"
     },
     {
-      "name": "Shivakrithik Subramanian",
-      "title": "Video Marketer",
-      "co": "CloudSEK",
+      "name": "Shasvathi Siva",
+      "title": "Creative Consultant",
+      "co": "Freelance",
       "fn": "",
       "seniority": "",
       "icp": false,
       "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAABBjcX4B89PIoRLoUfZaQNYwFueDuCxrhBk"
+      "url": "https://www.linkedin.com/in/ACoAAA3MKPMBgi9ZGUnoL3WTeD69GO8K_jwqZtw"
     },
     {
-      "name": "Sampath Kumar",
-      "title": "Assistant General Manager - Alumni Relations",
-      "co": "FLAME University",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAoxChwBCYq0JZKsNKTH7tFdS9iN_Sn9vnk"
-    },
-    {
-      "name": "Priya Bansal",
-      "title": "Senior Software Engineer",
-      "co": "Microsoft",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAiXGDMB8fw18bpQRFyfP6-h0brf1NL2Lgw"
-    },
-    {
-      "name": "Pavan Tulsija",
-      "title": "Regional Sales Manager",
-      "co": "Pidilite Industries Limited",
-      "fn": "",
-      "seniority": "Manager",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAABnOgp0B8vpwS3d6gv1ZBpmMA5nZFTMktKc"
-    },
-    {
-      "name": "Girdhar Mirchandani",
-      "title": "GM - Tech",
-      "co": "Unique Industrial Handlers Pvt Ltd",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAH5ZJIBHoRY3P6kqg_GQCqeBFwq6kJ0dM8"
-    },
-    {
-      "name": "Nithya Krishnamurthy",
-      "title": "AVP, Investment Banking",
-      "co": "KPMG India",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAB-ArkgBx5PihNCZVEe40J1CwdvKDp9FGGo"
-    },
-    {
-      "name": "Shivani Bohare",
-      "title": "B2C SaaS Content Writer",
-      "co": "Fireflies.ai",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAA87SsIB3t0V7COcD8ZVP0lwN-vyhv60E-0"
-    },
-    {
-      "name": "Narayanan S.",
-      "title": "Host & Writer",
-      "co": "Whatever Matters",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAA5zC1kBgMAZcuqkZH7eZrnt118b1mSR4TA"
-    },
-    {
-      "name": "Kate Marshall",
-      "title": "Partner Sales Director APAC",
-      "co": "Microsoft",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAhJC1AB6tGkINsHqSAyrqDemlB3j7xXsUQ"
-    },
-    {
-      "name": "Hardik Gupta CLMP™",
-      "title": "US GTM and Marketing Head",
-      "co": "aiRA by Capillary",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAmXui4BypbUx4b6q2wwwGMnkgJHGIiLSrE"
-    },
-    {
-      "name": "Raveesh Motlani",
-      "title": "Co-Founder",
-      "co": "Stealth AI Startup",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAABRfU2QBDfyI5Lli9fRtrQ7CcVAcwWV_uDc"
-    },
-    {
-      "name": "Ishani Bavavala",
-      "title": "Brand Marketer",
-      "co": "91Ninjas",
-      "fn": "Brand",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAE7gCYYBOnf4TLOz3lsdrdtnUJWwafKzvMU"
-    },
-    {
-      "name": "Sabahet Amjad",
-      "title": "Senior Product Marketing Manager",
-      "co": "Fuze Finance",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAemuhsBooaO43vJxFKNMKREfPwj9BAjvUw"
-    },
-    {
-      "name": "Muskan Hans",
-      "title": "Field Marketing (APAC IMEA)",
-      "co": "Cvent",
-      "fn": "Demand Generation",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAACWvSHkB-B2iTwYWPXWguGEBhROvfDZd8WM"
-    },
-    {
-      "name": "Viswanathan Nadarajah",
-      "title": "Growth Marketing Lead",
-      "co": "ThreatAware",
-      "fn": "Growth",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAACsrHJoB_KIJhz1wnMq6tsHrvQpBbJqmps4"
-    },
-    {
-      "name": "Ranjani Subramanian",
-      "title": "Marketing",
-      "co": "Prudent AI",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAB5Pk-4BXtVYzo82Ia_Y7wgOqV6aHFlVvVU"
-    },
-    {
-      "name": "Nayna Garg",
-      "title": "Senior Account Director",
-      "co": "LinkedIn",
-      "fn": "",
-      "seniority": "Director",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAUE5noBxZcezE63nQ8_PINbz9xWXN3XPoo"
-    },
-    {
-      "name": "Shrivarshini S.",
-      "title": "Marketing Manager",
-      "co": "SiftHub",
+      "name": "Sharada Murthy",
+      "title": "Member Leadership Staff",
+      "co": "Zoho",
       "fn": "Marketing",
       "seniority": "",
       "icp": false,
       "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAABlDAf8Bzmq9d2UQG9jeUXnw7ISWsyYcQgc"
-    },
-    {
-      "name": "Kamal 🔵🔵🔵🟡",
-      "title": "Community Growth Associate",
-      "co": "Tagshop AI",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAACLmHMsBK7c6aLAtaRXovqDMYO6RGAOUlnE"
-    },
-    {
-      "name": "Elina Saxena",
-      "title": "Content Team Lead",
-      "co": "Trackier",
-      "fn": "Marketing",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/elinaaa"
-    },
-    {
-      "name": "Saheen C Najeeb",
-      "title": "Digital Strategist | Product Business Consultant",
-      "co": "Adobe",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/saheencn"
-    },
-    {
-      "name": "Kausar Borbhuyan",
-      "title": "Performance Marketing Manager",
-      "co": "Multiplier",
-      "fn": "ABM",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAABlsI_gBa3xcNUnot-k8zKtBydjI02FdHc0"
-    },
-    {
-      "name": "Khushi Daruka",
-      "title": "Founder",
-      "co": "InConnect | Culture x Content x Commerce",
-      "fn": "Revenue",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAACvO_IwBqgSGrVq8pKXhGddFatUTVQnc04w"
-    },
-    {
-      "name": "Ravi Teja B",
-      "title": "Product Marketing",
-      "co": "i95Dev Inc.",
-      "fn": "Marketing",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAABooRgYBf1p1x0VOPijFdIQHGrrqGJM5VYY"
-    },
-    {
-      "name": "Jacques Fischer",
-      "title": "CEO and Founder",
-      "co": "CulturalChange",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAACsqEoBcnO57pyjE1AQjuGacO53MI8fTPY"
-    },
-    {
-      "name": "Iain Eyre",
-      "title": "Founder",
-      "co": "LL&LI Founder | (Longevity, Life Design & Performance)",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAABdfS4BD-E_shVx9-GQspO_dQo5x7Y8yAA"
-    },
-    {
-      "name": "Kary Oberbrunner®",
-      "title": "Founder",
-      "co": "Instant IP®",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/ACoAAAKNJUsBM96vjyUx2oxq4f46MrSFqnWiyF0"
-    },
-    {
-      "name": "Vikram Chonkar",
-      "title": "Loyalty Consultant",
-      "co": "Cybint Solutions",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Mansi",
-      "url": "https://www.linkedin.com/in/vikram-chonkar-4774b9201"
-    },
-    {
-      "name": "Ayushi Mahato",
-      "title": "Lead - GTM Strategy & AI Operations",
-      "co": "SipraHub",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAC0ayVkBL0k7b2yyiq7V0HyyIzc9o37oVOM"
-    },
-    {
-      "name": "Venus Cadenas",
-      "title": "Capital Raising Associate",
-      "co": "Nassau Street Partners",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAB32igwBoF-lg0yDP2KQ6OdKYcIb8uSfk5o"
-    },
-    {
-      "name": "CA Ashutosh Khandelwal",
-      "title": "Partner",
-      "co": "PVA & Associates",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAANIPiEB9hEOioJWAQBW0O10HhiG6Y_fUw4"
-    },
-    {
-      "name": "Katya Rozenoer",
-      "title": "Co-founder and CEO",
-      "co": "Blastra",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAADYAxoBGE__lZOn2yxGKW5cNiSQ_gzQWhM"
-    },
-    {
-      "name": "Swapnil P.",
-      "title": "Senior Specialist, Trust & Safety",
-      "co": "G2",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAACX_zQEBTMA8uxeur88ZFj6bbjWUcZisyac"
-    },
-    {
-      "name": "Anushka Khare",
-      "title": "Software Engineer II",
-      "co": "Honeywell Technologies",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAADTlb6ABRK2P3QCZClLe9bOqhLpbRS8KR5s"
-    },
-    {
-      "name": "Syed Hadi",
-      "title": "Product Marketing & Partnerships Lead (Growth)",
-      "co": "AccuKnox",
-      "fn": "Marketing",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAACbTs5QBYISfl6E8vioNoQVk5NXJH9gsJ5Q"
-    },
-    {
-      "name": "Ananda Narasimhan",
-      "title": "Director of GTM and AI Enablement",
-      "co": "Transmission",
-      "fn": "",
-      "seniority": "Director",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAr72wcBqe_lTq90B1ZUccv06MZ5Dt-MHHQ"
-    },
-    {
-      "name": "Sachin S Shenoy",
-      "title": "Account Executive",
-      "co": "G2",
-      "fn": "Marketing Ops",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAADALC2kBv8w7iQh3_VYwIqpfwLrc5fiW8B4"
-    },
-    {
-      "name": "Heidi S.",
-      "title": "Research Fellow",
-      "co": "Integrated Management Student Fellowship",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAADXlYXEBNkSAT_PSO7yfluKq2Kt7YzgavsM"
-    },
-    {
-      "name": "Rob Jansen",
-      "title": "Directeur Qupra",
-      "co": "Qupra Datacenters",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAADluLEBdffi7dp0D07TvyaA8R_OaV8hx6k"
-    },
-    {
-      "name": "Nick Kouma",
-      "title": "Enterprise Account Manager",
-      "co": "G2",
-      "fn": "",
-      "seniority": "Head",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAJk-tUBmCESo51Vag6ODtWbqoNGU87YmkI"
-    },
-    {
-      "name": "Jeremy Levin",
-      "title": "Enterprise Account Manager",
-      "co": "G2",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAMu-90Ba3kClu4uLLNOsyZSkU8lIUUE77Y"
-    },
-    {
-      "name": "Randall Zellers",
-      "title": "Sales Manager, Mid-Market",
-      "co": "G2",
-      "fn": "",
-      "seniority": "Head",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAZLFMMB2zC5_JCFwOKzSB3QTAerhbEvEig"
-    },
-    {
-      "name": "Colton Richardson",
-      "title": "Commercial Account Manager",
-      "co": "G2",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAABWb2csBpT--lXmqTk0bo2TxLZTVuJdXfs0"
-    },
-    {
-      "name": "Yogesh Pai",
-      "title": "Founder",
-      "co": "Krump",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAACOk1f0B8RtUusNdhv8GiFNZDVnCJcSnw0s"
-    },
-    {
-      "name": "Declan Jackman",
-      "title": "Business Development Representative",
-      "co": "G2",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAEcR7yEBsamJyV8Q_GYZfqpskjgJwpKKAYI"
-    },
-    {
-      "name": "G2",
-      "title": "137,032 followers",
-      "co": "",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/company/g2dotcom/"
-    },
-    {
-      "name": "Godard Abel",
-      "title": "Co-founder & CEO",
-      "co": "G2",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g"
-    },
-    {
-      "name": "Daniel Macià",
-      "title": "Founder & CEO",
-      "co": "ASTRAD",
-      "fn": "ABM",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAACKbliwBIUuSByiR_5mEwvB7usV9S2XCMZU"
-    },
-    {
-      "name": "Priti Patel",
-      "title": "Chief People Officer",
-      "co": "G2",
-      "fn": "",
-      "seniority": "Chief",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAOXh-0BEQTpqA9GflJRKfOUQzAujA7ODpQ"
-    },
-    {
-      "name": "Prasad Hassan",
-      "title": "Founder/CEO",
-      "co": "Brandvelocity.ai",
-      "fn": "Marketing",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAGKbN0BxNOKRUha3CDKOKYEpiF4gMzKEeM"
-    },
-    {
-      "name": "Rick Rolbiecki",
-      "title": "Relationship Manager (Mid-Market)",
-      "co": "G2",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAABz1zhcBTJazWIB2Sk-9dAjJVtMT2vnhNnE"
-    },
-    {
-      "name": "Vikas Pareek",
-      "title": "GTM Engineer",
-      "co": "Everstage",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAB5DcAUBuikScs5vZm-_3TGi1mDxqeFlCwM"
-    },
-    {
-      "name": "Bhuvi Gaikwad",
-      "title": "SDR - EMEA & APAC",
-      "co": "G2",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAADGHC3kBoh_TiwslksMdETSiHNwAS7YBivY"
+      "url": "https://www.linkedin.com/in/ACoAABtbyP4BMrmRZoKqR5Iz14yv0QSB8YPEgek"
     },
     {
       "name": "Sriram Swaminathan",
@@ -2049,493 +2504,273 @@
       "fn": "",
       "seniority": "",
       "icp": false,
-      "on": "Sri",
+      "on": "Mansi",
       "url": "https://www.linkedin.com/in/ACoAABCadfwBn9W_jq5stnvxA5JUoIsH_V6f-98"
     },
     {
-      "name": "Ashkar Gomez",
-      "title": "Founder & CEO",
-      "co": "7 Eagles",
+      "name": "Adarsh Jalan",
+      "title": "Senior Associate Consultant(Business Analyst)",
+      "co": "Infosys",
       "fn": "",
       "seniority": "",
       "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAADGs4DMB9bCZ1sxKikYMOHYyczoPPMI3EBE"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACJjNCUB2f9AUyX1FeXUHQ47BKX9wkdYZgo"
     },
     {
-      "name": "Ashmita Das",
-      "title": "Account Manager",
-      "co": "G2",
-      "fn": "Growth",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAiEDbcB2_lX_DN_sK9V2LbCMpxTjsfUZk0"
-    },
-    {
-      "name": "Aditi Nafde",
-      "title": "Senior Account Director",
-      "co": "LinkedIn",
-      "fn": "",
-      "seniority": "Director",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAB6t6XQBt1uhBcvJx99mFA66eASlP_htWFY"
-    },
-    {
-      "name": "Tripp Smith",
-      "title": "Strategic Account Manager",
-      "co": "G2",
+      "name": "Himani C.",
+      "title": "Assistant Manager",
+      "co": "Deloitte",
       "fn": "",
       "seniority": "",
       "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/trippsmith"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABn26eIBXvEEYZVPE_fdW9CDveE_v_Rj6GA"
     },
     {
-      "name": "Lauren McGrath",
-      "title": "Partner Success Manager",
-      "co": "G2",
+      "name": "Namita Mitla",
+      "title": "Head - Marketing",
+      "co": "Hunger Inc.",
       "fn": "",
       "seniority": "",
       "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/mcgrath-lauren"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAATSMXoBoDVCGAIxi94cmp_YwKa-EjhoQyk"
     },
     {
-      "name": "YouLynq.me US",
-      "title": "2,247 followers",
+      "name": "Daksh Goel",
+      "title": "Founding GTM / Product",
+      "co": "MachGen AI",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADGm9DoBAv7Ffg8fhY3fzzEPPAQkNmPYXKw"
+    },
+    {
+      "name": "Kavya Paravastu",
+      "title": "Executive Researcher",
+      "co": "Mercuri Urval",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACPZWC0BZrDmNozOFDE1N9eSO5wUReVG2Fo"
+    },
+    {
+      "name": "Gaurav Krishna Nandu",
+      "title": "Global Product Marketer (PMM) - IBM Automation",
+      "co": "IBM",
+      "fn": "Marketing",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACN3IiwBOQCadLdCn1ceJQPy5KHfe7esBx4"
+    },
+    {
+      "name": "Jyothi Kumar D",
+      "title": "Software Engineer",
+      "co": "myRA AI",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADavyocBgGwkZ9uGJ4kDr-5N88MUdXmHdGA"
+    },
+    {
+      "name": "Mohammed Hafeez 🚀",
+      "title": "Website Developer",
+      "co": "Glean",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACZkAbUBc4_UfGoN-QWJGVqaHmKrpVUcyGQ"
+    },
+    {
+      "name": "Apeksha Jain",
+      "title": "Founder & Creative Director",
+      "co": "AJC Creative Consultancy",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACQXSzEBlGP317q2JlwElc8S-6qZPyMVJ8E"
+    },
+    {
+      "name": "Kedarnath Gupta",
+      "title": "Independent Creative Consultant",
       "co": "",
       "fn": "",
       "seniority": "",
       "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/company/youlynq-me-us/"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAKB7HkBxwnx1eXcObiSLtsuiTH8BG1-R3M"
     },
     {
-      "name": "Mktg.Tech",
-      "title": "821 followers",
-      "co": "",
+      "name": "Sean Benhur",
+      "title": "Senior AI Engineer",
+      "co": "Navan",
       "fn": "",
       "seniority": "",
       "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/company/mktg-tech/"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAC7b87UBODB0Mcx--45JXRjNe6x9N0BwxMY"
     },
     {
-      "name": "ProspectSocial",
-      "title": "8,535 followers",
-      "co": "",
+      "name": "Neelakshi Manchanda",
+      "title": "GTM- Strategic Solution Consultant",
+      "co": "Glean",
       "fn": "",
       "seniority": "",
       "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/company/revtree/"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAC6tv1QBaVIYua71DLNnI5-OuxBZRxCwgIE"
     },
     {
-      "name": "Hudhayfah M.",
-      "title": "Founder & CEO",
-      "co": "Faymad",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAF1hNdMBZLsP8JIVV2-2yAHWOfUr7SHLiYg"
-    },
-    {
-      "name": "MarketerFirst, LLC",
-      "title": "1,655 followers",
-      "co": "",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/company/marketerfirst/"
-    },
-    {
-      "name": "Shivanshu Sharma",
-      "title": "Marketing Manager",
-      "co": "Axtria - Ingenious Insights",
-      "fn": "Demand Generation",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAABQc2eIBmARXfMfegH1RYUj_qb9k0tuqv5Q"
-    },
-    {
-      "name": "Rose Aldeza",
-      "title": "Capital Raising Associate",
-      "co": "Nassau Street Partners",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAADiFfZEBCAsKwy-bsbEtl9Cwx97CW6OEof4"
-    },
-    {
-      "name": "Chandni Wadera",
-      "title": "Global Client Executive, APAC- Strategic Accounts",
-      "co": "LinkedIn",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAA9Su-oBFkJIP5kIwPhSFczs9kaHf0e2R9w"
-    },
-    {
-      "name": "Kamil Bednarski",
-      "title": "Co-Founder",
-      "co": "IntentBid",
-      "fn": "ABM",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAADM11vYBYaQqD1CdgzyjskKosnURWWUju18"
-    },
-    {
-      "name": "Sam Karkhanis",
-      "title": "Freelance Contractor",
-      "co": "Upwork, Fiverr, PeoplePerHour",
+      "name": "Madhuri Maharana",
+      "title": "Ecommerce Email Marketer",
+      "co": "Freelance | Self-Employed",
       "fn": "Marketing",
       "seniority": "",
       "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAushRcBGtGJMlFn8okQ2NiSNbpoMEgzH5w"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABThmDIBU9X5A88oR-ntDf6Z52XXvxM4AjM"
     },
     {
-      "name": "Abhishek Jha",
-      "title": "Marketing Science Strategist APAC",
-      "co": "LinkedIn",
+      "name": "Jiral W.",
+      "title": "Strategy Associate",
+      "co": "Rediffusion Brand Solutions Pvt Ltd",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACtzz_kBdJaeUvfIvXVCyXvqbl3O0LaFRHk"
+    },
+    {
+      "name": "Bhargavi S.",
+      "title": "French Translator | LLM & RLHF Evaluator | Digital Marketer - B2B & B2C",
+      "co": "Freelance",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAOzKkQB6f_pPItSJtxPv4gwvR4qfWwp9pM"
+    },
+    {
+      "name": "Dhanush Kumar",
+      "title": "Digital Marketing Executive",
+      "co": "SILAII",
       "fn": "Marketing",
       "seniority": "",
       "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAi2HhgB_PHmSRD3MvGswDOw4h8IZUbkCrI"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAEDhwd8BGgydk-t-EvORIwsXyxYssRf7Vwk"
     },
     {
-      "name": "Nikhil Bhogaraju",
-      "title": "Co-founder & Chief Operating Officer",
-      "co": "Accredian",
-      "fn": "Growth",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAABLq1ygBIsCl1lmpHnC3e4KhvWIvwrBmn30"
-    },
-    {
-      "name": "Karishma Pal",
-      "title": "Enterprise Account Executive",
-      "co": "LinkedIn",
-      "fn": "Growth",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAABHHkMIBgCldXkbxyWVS-TfP0BX8FRgQGio"
-    },
-    {
-      "name": "Srinath Ramachandra",
-      "title": "Head of Marketing Science & Technology (Analytics) LinkedIn Marketing Solutions APAC",
-      "co": "LinkedIn",
-      "fn": "Marketing",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAFq7XwBOqAcM03qTfskEzu8CeslUaCftzs"
-    },
-    {
-      "name": "Nawaf Ghansar",
-      "title": "Account Director",
-      "co": "LinkedIn",
-      "fn": "Revenue",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAANkwdMBi9chy6PMU41narBkUopy-GnH5_s"
-    },
-    {
-      "name": "Dinakar Venkata",
-      "title": "Senior Manager Strategy Operations",
-      "co": "Darwinbox",
-      "fn": "Marketing Ops",
-      "seniority": "",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAABbq_EUBHImc2scdxuoPVI3ELOAQ14v-SEg"
-    },
-    {
-      "name": "Sneha Bansal",
-      "title": "Account Director",
-      "co": "LinkedIn",
-      "fn": "",
-      "seniority": "Director",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAB3iGvsB1J1gb7yL_F2n10yoIWOa6Yr5soE"
-    },
-    {
-      "name": "Drisya Sunil",
-      "title": "Account Director",
-      "co": "LinkedIn",
-      "fn": "",
-      "seniority": "Director",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAACKK2rIB2stNSZUx8GE-NAd9Cv4Jvicq7PI"
-    },
-    {
-      "name": "Tania Gupta",
-      "title": "Senior Manager, Marketing Science and Technology",
-      "co": "LinkedIn",
-      "fn": "Marketing",
-      "seniority": "Senior Manager",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAAZ-F9sBChB8QZMIR4pnjRlKnDL-k8ywwe8"
-    },
-    {
-      "name": "Devajit Roy",
-      "title": "Head of LMS India, Growth & Mid-Market - Marketing Solutions",
-      "co": "LinkedIn",
-      "fn": "",
-      "seniority": "Head",
-      "icp": false,
-      "on": "Sri",
-      "url": "https://www.linkedin.com/in/ACoAAARKPUgBJANsp0Jvz0BW1dVBhGRZlej24Ts"
-    },
-    {
-      "name": "Kanishk Kumar Singh",
-      "title": "Analog Design Engineer",
-      "co": "Synopsys Inc",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAADv6c6wBsK6EKP70ieC-z18VHCAwiGvFCEE"
-    },
-    {
-      "name": "Brian Shaw",
-      "title": "Business Development Executive",
-      "co": "ASP-RCM Solutions",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAAESAzkcBTJE3mm07Jd__AjBHN2JgxnOCzJk"
-    },
-    {
-      "name": "Marketing Engine",
-      "title": "10 followers",
-      "co": "",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/company/fractional-marketing-engine/"
-    },
-    {
-      "name": "JUAN O.",
-      "title": "Chief Operating Officer",
-      "co": "Nationwide Elite Media",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAAAo1oc0BilPXSaglT-qgHrfsoMy_WNwZBns"
-    },
-    {
-      "name": "Garima Pandey",
-      "title": "Vice President Marketing",
-      "co": "AISquared",
-      "fn": "Marketing",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAABO9PdwBQoIUjPx3pqFtVCHgwjXVp_rOVOY"
-    },
-    {
-      "name": "Dr.Shadi Mahyari Zand",
-      "title": "Member of the Board of IESE  Business Schooll",
-      "co": "IESE Business School",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAABzkdPYB4IOChyPD1YIS3g77yMMl9r-SMic"
-    },
-    {
-      "name": "Georgey Jacob",
-      "title": "Head of Growth- Dental RCM",
-      "co": "Needletail AI",
-      "fn": "Growth",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAAAMnxgUBEbRI_cU-caTUIK0I8zcHNPA_qkE"
-    },
-    {
-      "name": "Akshaya Sankpal",
-      "title": "Integrated Marketing Manager",
-      "co": "Hiver",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAABqnAAIBt6DLNCg6lx8rtkQXlLsE4_TzGMM"
-    },
-    {
-      "name": "Aman Gandhi",
-      "title": "Senior Client Solutions Manager",
-      "co": "LinkedIn",
+      "name": "Bharathwaj Sundar",
+      "title": "Program Manager - Sub Same Day",
+      "co": "Amazon",
       "fn": "",
       "seniority": "Manager",
       "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAABmtJkAB92AQo3IJwOWlh7PRkqY_zwbg5yY"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABj-hz0Bx9GiKDnb4i6YP7zYTBshdXBp130"
     },
     {
-      "name": "Amit Verma",
-      "title": "Founder | Owner",
-      "co": "Digitup Solutions Pvt. Ltd.",
+      "name": "Dikshant kumar",
+      "title": "Associate Consultant",
+      "co": "Levers for Change Consulting Practice",
       "fn": "",
       "seniority": "",
       "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/amit82"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACtCmegBJpm0KKdgdBapnZhN5KnYB9TxwTQ"
     },
     {
-      "name": "Sy Nitti",
-      "title": "Chief Architect & Co-Founder",
-      "co": "ADG Precision",
-      "fn": "",
-      "seniority": "Chief",
+      "name": "Anjaly Rose",
+      "title": "Growth Marketing Specialist",
+      "co": "WebYes",
+      "fn": "Growth",
+      "seniority": "",
       "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/synitti"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAADNHUtABz342M3DonV3NeJS_oLD-CGApvDk"
     },
     {
-      "name": "Branko Boro",
-      "title": "Founder",
-      "co": "Dragonweaver Media Worldwide",
+      "name": "Abhinav Jolly",
+      "title": "Growth Consultant",
+      "co": "Self-Employed",
+      "fn": "Growth Marketing",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAABNWGnMBgvE8Tayh97nQSDasknxJo5ROUU0"
+    },
+    {
+      "name": "RATTANDEEP SINGH",
+      "title": "Machine Learning Engineer",
+      "co": "Meta",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAACK_ESABSqj64riIeM8BZPwAybIu6-ftIuA"
+    },
+    {
+      "name": "Bugata Sai Swaroop",
+      "title": "Growth Manager",
+      "co": "Lenskart.com",
+      "fn": "Growth",
+      "seniority": "Manager",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAB-E2msBZqNx1XxuoqufI0E3Bt2-1lCAvwo"
+    },
+    {
+      "name": "Kriti Raju",
+      "title": "Founder's Office - GTM Engineer",
+      "co": "Gloroots AI",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAD2SwXIBbk24b831wL_YYL0mBYzyUaiaTJ0"
+    },
+    {
+      "name": "Meera Radhakrishnan",
+      "title": "Senior Innovation Manager - Catalyze",
+      "co": "Lowe's Companies, Inc.",
+      "fn": "",
+      "seniority": "",
+      "icp": false,
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAAzAENgBz2S6jsWZnxaJdr6buhZ7svNtIsU"
+    },
+    {
+      "name": "Immanual K",
+      "title": "PPC Analyst",
+      "co": "PipeRocket Digital",
       "fn": "ABM",
       "seniority": "",
       "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAAAPHjrwBZm5FVhlFrmoB-fN2psRkQ8EZWNA"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAD1sZ2oBwzJ8M2V6oZvLU0Cbywlw1cZKlu0"
     },
     {
-      "name": "Tanvi M.",
-      "title": "Product Marketing Consultant",
-      "co": "NeonTrumpet",
-      "fn": "Marketing",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAACxrhLYBibLn2gDEYpfsoBwgX8gtSpp7vGI"
-    },
-    {
-      "name": "Meghana Bhate",
-      "title": "Member",
-      "co": "Pavilion",
-      "fn": "Demand Generation",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAAA_UqNgB5dF57DD3JxhgPTS-wvj6Pvq0L4c"
-    },
-    {
-      "name": "◽️ Olga Bialkovich ◽️",
-      "title": "Chief Executive Officer",
-      "co": "U [in] AI",
-      "fn": "Marketing",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAAAxyTfMBFFoq1KrmtwjwZBsWcMZ5my-bb04"
-    },
-    {
-      "name": "Adechina D. ODJO",
-      "title": "Chef produit marketing | CRM & Lifecycle Marketing - Acquisition, Engagement, & Fidélisation",
-      "co": "Groupe NGPA",
-      "fn": "Marketing",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAAChCuSAB0uW1ToWyqHySAm5wXwpI4xGz9Cg"
-    },
-    {
-      "name": "Eswari Sankaranarayanan",
-      "title": "Personal Branding Strategist",
-      "co": "Self Employed",
+      "name": "Abhinaya Muppina",
+      "title": "Article Assistant",
+      "co": "Srikanth & Srinivasa Chartered Accountants",
       "fn": "",
       "seniority": "",
       "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAACz6NUABeLwrC6XDvDalnR7r0-HSp22ppLg"
-    },
-    {
-      "name": "Vladimir Blagojević",
-      "title": "Co-founder",
-      "co": "FullFunnel.io",
-      "fn": "Demand Generation",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAAAA1ouEBUmT_-q_eNNVBwNWETyvlW84Roto"
-    },
-    {
-      "name": "Ronak Bhojak",
-      "title": "Research Analyst",
-      "co": "Decimal Point Analytics",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAAB0E2MwBImvMv7O3CxBCfAr7zdN5z-Vs7WI"
-    },
-    {
-      "name": "Nicholas Laub",
-      "title": "Business Development",
-      "co": "LinkedIn",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAACWBg-cBtliLLhSVpuIdkwH78bY3pkf2jPk"
-    },
-    {
-      "name": "Andrei Zinkevich",
-      "title": "Co-founder",
-      "co": "FullFunnel.io",
-      "fn": "ABM",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/ACoAAAgppRcBD_L2M4QSKojfpa8CmZN8MVunz4g"
-    },
-    {
-      "name": "Yaznaia Jaramillo",
-      "title": "Co-Founder & Director of Expansion",
-      "co": "ExpansionOS",
-      "fn": "",
-      "seniority": "",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/yaznaia-jaramillo"
-    },
-    {
-      "name": "Timothy Habif, MBA",
-      "title": "Founder",
-      "co": "AI First Producers",
-      "fn": "",
-      "seniority": "Director",
-      "icp": false,
-      "on": "Praveen",
-      "url": "https://www.linkedin.com/in/timothy-habif"
+      "on": "Mansi",
+      "url": "https://www.linkedin.com/in/ACoAAEGlHwcBlRyNTRTZZoyOdDft8OBsIhCYZfY"
     }
   ],
   "totals": {
-    "engagements": 156,
-    "icp": 25,
-    "uniqueEngagers": 133
+    "engagements": 391,
+    "icp": 75,
+    "uniqueEngagers": 326
   }
 }
